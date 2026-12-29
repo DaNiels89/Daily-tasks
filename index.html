@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My tasks</title>
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>My tasks</h1>
+  <div class="summary">
+    <p id="current-date"></p>
+    <p id="streak"></p>
+  </div>
+  <progress id="progress-bar"></progress>
+  <div class="summary">
+    <p id="done-message" hidden>All done for today! 🎉</p>
+    <p id="task-count"></p>
+  </div>
+  <ul id="task-list"></ul>
+  <form id="task-form">
+    <input type="text" id="task-input" placeholder="New task" required>
+    <button type="submit">Add task</button>
+  </form>
+</body>
+</html>
