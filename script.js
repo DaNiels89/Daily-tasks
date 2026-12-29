@@ -163,6 +163,12 @@ taskInput.addEventListener ('input', () => {
   taskInput.setCustomValidity('');
 });
 
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && localStorage.getItem('lastDate') !== new Date().toDateString()) {
+    location.reload();
+  }
+});
+
 if (location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js');
 }
